@@ -1,6 +1,6 @@
 import sys
-from utils import read_trades, print_pnl
-from pnl import PnL
+from .utils import read_trades, print_pnl
+from .pnl import PnL
 
 def main():
     if len(sys.argv) != 3:
@@ -15,8 +15,8 @@ def main():
         sys.exit(1)
 
     trades = read_trades(input_file)
-    PnLcalculator = PnL(accounting_method)
-    result = PnLcalculator.process_trades
+    pnl_calculator = PnL(accounting_method)
+    result = pnl_calculator.process_trades(trades)
 
     print_pnl(result)
 

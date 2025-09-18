@@ -3,7 +3,6 @@ from collections import deque
 class PnL:
     def __init__(self, method="fifo"):
         self.method = method
-        # set of deque for price and qty
         self.shares = {} 
 
     def process_trades(self, trades):
