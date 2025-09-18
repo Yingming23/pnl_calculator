@@ -1,4 +1,3 @@
-import pytest
 from pnl_calculator.pnl import PnL
 
 def test_fifo_example():
